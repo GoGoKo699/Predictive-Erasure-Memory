@@ -1,0 +1,22 @@
+# Predictive Erasure Memory
+
+Sequential erasure routing with one surviving qubit per round and a finite classical record of predictive observations.
+
+## Scientific route
+
+- [Replay model](science/model.md) defines what is observed, retained and erased, and the all-trial final concurrence.
+- [Exact law](science/concurrence.md) gives the optimum for any known finite joint law of training outcome and survivor word.
+- [Routing](science/routing.md) constructs the W isometry, derives the effective amplitude-damping channel, and checks that discarding every record preserves the value.
+- [Memory](science/memory.md) proves the uniform finite-alphabet law, gives the modular streaming algorithm, and derives the nonuniform independent-source exponent with perfect training observations.
+- [Related work](references/RELATED_WORK.md) tracks how the problem builds on strategic quantum error correction, concurrence monogamy, and the method of types.
+
+## Learn
+
+- [Watrous bridge](learning/WATROUS_BRIDGE.md) teaches the partial trace, convex roof and branch calculations needed for the project.
+- [Milestone map](learning/MILESTONES.md) connects 12 preliminaries and 18 research milestones with prerequisites and references.
+
+## Reproduce
+
+- [Verification guide](verification/README.md) documents the Python command and the scope of the finite checks.
+
+The limited resource is the size of the classical record at the training-to-replay cut. The system carries a single logical qubit through each erasure. The general result permits local measurement and feedforward. The gate construction counts ideal rotations and does not assign a finite-precision synthesis cost.
