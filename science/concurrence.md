@@ -22,7 +22,7 @@ C_f=\sum_{b=1}^{K}\|q_b\|_2.
 Consequently, the sharp $`K`$-record optimum is
 
 ```math
-C_K(P)=\max_{f:\,|\operatorname{range} f|\le K}\sum_b\sqrt{\sum_s\left(\sum_{y:f(y)=b}P(S=s,Y=y)\right)^2}.
+C_K(P)=\max_{f:\,|\mathrm{range}(f)|\le K}\sum_b\sqrt{\sum_s\left(\sum_{y:f(y)=b}P(S=s,Y=y)\right)^2}.
 ```
 
 The maximization ranges over partitions of the measurement outcomes. Randomizing the record map cannot improve it. Any stochastic map from finite $`Y`$ is a mixture of deterministic maps, and the objective is convex in the resulting joint weights by the triangle inequality. Independent shared randomness is also covered by conditioning on the random seed in the converse and discarding it at the end.
