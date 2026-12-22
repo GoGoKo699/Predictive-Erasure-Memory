@@ -16,7 +16,15 @@ C_{\mathrm{opt}}=2^{-(n-b)/2},\qquad 0\le b\le n.
 
 For a noisy observation and a fixed record map, the general answer is the probability-weighted mean Euclidean norm of the posterior over survivor strings. The converse applies to adaptive encoding and decoding with classical measurement outcomes. A single-excitation encoder attains it by dividing its amplitude among the possible survivors according to their remaining squared likelihoods. The same concurrence survives after all flags and internal outcomes are discarded.
 
-## Read the science
+## A predictive record for a reusable array
+
+The sister project [Quantum Memory Record Capacity](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity) asks what happens when many sites survive and only vacancies receive fresh zeros. A label groups loss masks that must share one encoder. The full mask arrives after loss.
+
+On eight sites, [three labels are necessary and sufficient](science/preview.md#three-labels-on-eight-sites) to preserve four logical qubits and replenish two zeros after any pair of losses, starting with two further arbitrary residual wires.
+
+With independent loss probability $`1/4`$, raising long-term storage from $`1/4`$ to $`1/2`$ logical qubit per site costs **0.0737613082… preview bits per site per round**. This repository proves [the price of a label](science/preview.md#the-bitwise-inequality). The sister project supplies the [reversible construction and quantum entropy bounds](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/main/science/preview.md). The mean entanglement infidelity of the whole register must vanish over all trials as the round count $`T`$ grows with $`\log T=o(n)`$ for $`n`$ sites.
+
+## Read the replay science
 
 | Question | Read |
 | --- | --- |
@@ -24,18 +32,19 @@ For a noisy observation and a fixed record map, the general answer is the probab
 | Why does a finite record bound final concurrence, even with adaptive instruments? | [Exact law and monogamy proof](science/concurrence.md) |
 | How can a controller attain the bound after discarding the record? | [Single-excitation routing](science/routing.md) |
 | How do uniform and nonuniform sources change the memory cost? | [Finite streaming encoder and rate exponent](science/memory.md) |
-| Which ingredients and experimental motivations come from prior work? | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
+| Which ingredients come from prior work? | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 
 The result prices predictive information in a sequential, one-qubit interface. Each round permits ideal local operations and fresh ancillas. Exactly one physical qubit survives and no coherent side register crosses the erasure. Concurrence measures entanglement retained with the reference. The theorem gives the optimum for that score and that interface.
 
 ## Learn and reproduce
 
-The [Watrous bridge](learning/WATROUS_BRIDGE.md) starts with a partial trace of a two-wire encoder and follows the surviving Bell coherence through a replay tree. The [30-milestone map](learning/MILESTONES.md) and [reading guide](llms.txt) connect the model, proof and construction.
+The [Wilde bridge](learning/WILDE_BRIDGE.md) follows Bell coherence through a replay tree and shows how an eight-site preview changes the conditional loss probabilities. The [30-milestone map](learning/MILESTONES.md) and [reading guide](llms.txt) connect the model, proof and construction.
 
 Run the [finite checks](verification/README.md) from the repository root with Python 3.10 or newer.
 
 ```bash
 python3 verification/check_replay.py
+python3 verification/check_preview_labels.py
 ```
 
 ## Purpose and contact
