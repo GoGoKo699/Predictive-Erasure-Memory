@@ -2,7 +2,7 @@
 
 A predictive record groups possible future events that must share an encoder. In [one-qubit replay](concurrence.md), one wire survives each round and the weights in a group determine the attainable concurrence. In a reusable array, the decoder must protect a whole logical register **and** leave room to encode it again. Two masks in the same group can force incompatible demands on the surviving wires.
 
-The sister project [Quantum Memory Record Capacity](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity) develops the [storage curve, recovery circuit and quantum entropy bounds](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/main/science/preview.md). This page proves the finite label optimum and converts the entropy bounds to the sharp preview rate. At loss probability $`1/4`$, the cost to store half a logical qubit per site is **0.0737613082… bits per site per round**.
+The sister project [Quantum Memory Record Capacity](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity) develops the [storage curve, recovery circuit and quantum entropy bounds](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/6f5fdbd9cf77947deba4f686352dd94256839aa7/science/preview.md). This page proves the finite label optimum and converts the entropy bounds to the sharp preview rate. At loss probability $`1/4`$, the cost to store half a logical qubit per site is **0.0737613082… bits per site per round**.
 
 ## Three labels on eight sites
 
@@ -40,7 +40,7 @@ Suppose disjoint $`E,F`$ are both correctable under that encoder. Let $`D`$ be t
 \end{aligned}
 ```
 
-This is the exact disjoint case of [the two-mask bound (1)](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/main/science/preview.md#two-possible-losses). For a third pair $`H\subset D`$, the chain rule and strong subadditivity give $`4\le S(H\mid G)+2`$. Thus $`S(GH)=4`$. Correcting $`H`$ would require eight bits of entropy on its six survivors.
+This is the exact disjoint case of [the two-mask bound (1)](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/6f5fdbd9cf77947deba4f686352dd94256839aa7/science/preview.md#two-possible-losses). For a third pair $`H\subset D`$, the chain rule and strong subadditivity give $`4\le S(H\mid G)+2`$. Thus $`S(GH)=4`$. Correcting $`H`$ would require eight bits of entropy on its six survivors.
 
 Color each edge of the complete graph on eight sites by one successful label. With two colors, remove vertex-disjoint paths of two differently colored edges until two paths have been taken or none remains.
 
@@ -70,7 +70,7 @@ W&=(1-q-r+z)(x+y)/2-z .
 \end{aligned}
 ```
 
-A qubit's conditional entropy lies between $`-1`$ and $`1`$, hence $`x,y\in[0,1]`$. Put $`d=1-p-K`$. The [storage entropy bounds (2)–(4)](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/main/science/preview.md#accounting-for-lost-entropy) imply
+A qubit's conditional entropy lies between $`-1`$ and $`1`$, hence $`x,y\in[0,1]`$. Put $`d=1-p-K`$. The [storage entropy bounds (2)–(4)](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/6f5fdbd9cf77947deba4f686352dd94256839aa7/science/preview.md#accounting-for-lost-entropy) imply
 
 ```math
 \begin{aligned}
@@ -129,7 +129,7 @@ For any real $`u`$, subtracting $`uv`$ from $`D_a(v)`$ changes the reference par
 \end{aligned}
 ```
 
-Swapping the masks proves the remaining case. At $`a=1/6`$ and $`b=1/2`$ the only equality points $`(q,r,x,y)`$ are $`(a,a,0,0)`$ and $`(b,b,1,1)`$. Indeed, the mixed vertices have positive slack, and the two other vertices reach equality at different probability pairs. This strict separation enters the proof of [what an optimal preview reveals](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/main/science/preview.md#what-an-optimal-preview-reveals).
+Swapping the masks proves the remaining case. At $`a=1/6`$ and $`b=1/2`$ the only equality points $`(q,r,x,y)`$ are $`(a,a,0,0)`$ and $`(b,b,1,1)`$. Indeed, the mixed vertices have positive slack, and the two other vertices reach equality at different probability pairs. This strict separation enters the proof of [what an optimal preview reveals](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/6f5fdbd9cf77947deba4f686352dd94256839aa7/science/preview.md#what-an-optimal-preview-reveals).
 
 ## The preview rate
 
@@ -143,7 +143,7 @@ B&\ge h(p)-\mathbb E h(q)\\
 \end{aligned}
 ```
 
-For $`0\lt d\lt1/2`$, put $`d_*=(1-\sqrt{1-2p})/2`$. Use the [storage construction](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/main/science/preview.md#the-storage-curve) with reserve fraction $`s`$ and loss probabilities $`a,b`$ within the active and reserve blocks.
+For $`0\lt d\lt1/2`$, put $`d_*=(1-\sqrt{1-2p})/2`$. Use the [storage construction](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/6f5fdbd9cf77947deba4f686352dd94256839aa7/science/preview.md#the-storage-curve) with reserve fraction $`s`$ and loss probabilities $`a,b`$ within the active and reserve blocks.
 
 | Regime | $`s`$ | $`a`$ | $`b`$ |
 | --- | --- | --- | --- |

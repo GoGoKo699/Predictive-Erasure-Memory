@@ -13,7 +13,7 @@ Sequential erasure routing with one surviving qubit per round and a finite class
 ## Reusable arrays
 
 - [Mask preview](science/preview.md) gives the three-label theorem for eight sites, proves the bitwise relative entropy inequality and derives the sharp preview cost. This page uses K for storage rate and B for preview bits per site per round.
-- [Quantum Memory Record Capacity](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/main/science/preview.md) supplies the reversible array decoder, the coupled-mask entropy bounds and the optimality conditions. Preview labels precede encoding and full masks follow loss. Many sites survive. Only vacancies supply zeros. The whole register must retain entanglement over all trials.
+- [Quantum Memory Record Capacity](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/6f5fdbd9cf77947deba4f686352dd94256839aa7/science/preview.md) supplies the reversible array decoder, the coupled-mask entropy bounds and the optimality conditions. Preview labels precede encoding and full masks follow loss. Many sites survive. Only vacancies supply zeros. The whole register must retain entanglement over all trials.
 
 ## Learn
 

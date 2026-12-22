@@ -22,7 +22,7 @@ The sister project [Quantum Memory Record Capacity](https://github.com/GoGoKo699
 
 On eight sites, [three labels are necessary and sufficient](science/preview.md#three-labels-on-eight-sites) to preserve four logical qubits and replenish two zeros after any pair of losses, starting with two further arbitrary residual wires.
 
-With independent loss probability $`1/4`$, raising long-term storage from $`1/4`$ to $`1/2`$ logical qubit per site costs **0.0737613082… preview bits per site per round**. This repository proves [the price of a label](science/preview.md#the-bitwise-inequality). The sister project supplies the [reversible construction and quantum entropy bounds](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/main/science/preview.md). The mean entanglement infidelity of the whole register must vanish over all trials as the round count $`T`$ grows with $`\log T=o(n)`$ for $`n`$ sites.
+With independent loss probability $`1/4`$, raising long-term storage from $`1/4`$ to $`1/2`$ logical qubit per site costs **0.0737613082… preview bits per site per round**. This repository proves [the price of a label](science/preview.md#the-bitwise-inequality). The sister project supplies the [reversible construction and quantum entropy bounds](https://github.com/GoGoKo699/Quantum-Memory-Record-Capacity/blob/6f5fdbd9cf77947deba4f686352dd94256839aa7/science/preview.md). The mean entanglement infidelity of the whole register must vanish over all trials as the round count $`T`$ grows with $`\log T=o(n)`$ for $`n`$ sites.
 
 ## Read the replay science
 
